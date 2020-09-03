@@ -13,6 +13,16 @@ parameters:
 Response:
 
 > **200**
+`{
+  "fulfillmentMessages": 
+                         [ {
+                             "text": 
+                                     {
+                                       "text": [_RESULTS LIST_]
+                                     }
+                            } ]
+}`
+
 
 > **404**
 
@@ -58,12 +68,12 @@ Body request:
               'path_difficulty.original': string,
               'info_equipment': string,
               'info_equipment.original': string,
-              'type_period': openapi.Schema(type=openapi.TYPE_STRING),
+              'type_period': string,
               'type_period.original': string,
               'ordinal': int,
               'ordinal.original': int,
               'type': string,
-              'type.original': string,
+              'type.original': string
             },
   'request_parameters': {
                           'ordinal': int,
