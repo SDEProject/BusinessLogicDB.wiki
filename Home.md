@@ -119,9 +119,9 @@ Response: 200
 
 > `{"fulfillmentMessages": [{"text": {"text": [LIST OF SEARCH]}}]}`
 
-> {"fulfillmentMessages": [{"text": {"text": ["No search to show"]}}]}
+> `{"fulfillmentMessages": [{"text": {"text": ["No search to show"]}}]}`
 
-> {"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}
+> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
 
 **POST** /business_logic_db_layer/search/
 
