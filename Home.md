@@ -11,69 +11,68 @@ parameters:
 * shop_enum
 
 Response:
+
 > **200**
+
 > **404**
+
 > **500**
 
 **POST** /business_logic_db_layer/result/
 
 Body request:
-
+`
 {
+ 'context': {
+              'comune': string,
+              'comune.original': string,
+              'checkin': string,
+              'checkin.original': string,
+              'subject': string,
+              'subject.original': string,
+              'class_to': string,
+              'class_to.original': string,
+              'stop': string,
+              'stop.original': string,
+              'comune_from': string,
+              'comune_from.original': string,
+              'comune_to': string,
+              'comune_to.original': string,
+              'class_from': string,
+              'class_from.original': string,
+              'region': string,
+              'region.original': string,
+              'poi_activity_from': string,
+              'poi_activity_from.original': string,
+              'poi_activity_to': string,
+              'poi_activity_to.original': string,
+              'path_number': string,
+              'path_number.original': string,
+              'information': string,
+              'information.original': string,
+              'shop_enum': string,
+              'shop_enum.original': string,
+              'order': string,
+              'order.original': string,
+              'path_difficulty': string,
+              'path_difficulty.original': string,
+              'info_equipment': string,
+              'info_equipment.original': string,
+              'type_period': openapi.Schema(type=openapi.TYPE_STRING),
+              'type_period.original': string,
+              'ordinal': int,
+              'ordinal.original': int,
+              'type': string,
+              'type.original': string,
+            },
+  'request_parameters': {
+                          'ordinal': int,
+                          'type': string,
+                          'intentName': string
+                        }
+}
 
-  'context': {
-
-               'comune',
-
-               'comune.original',
-                                                         'checkin': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'checkin.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'subject': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'subject.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'class_to': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'class_to.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'stop': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'stop.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'comune_from': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'comune_from.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'comune_to': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'comune_to.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'class_from': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'class_from.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'region': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'region.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'poi_activity_from': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'poi_activity_from.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'poi_activity_to': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'poi_activity_to.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'path_number': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'path_number.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'information': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'information.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'shop_enum': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'shop_enum.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'order': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'order.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'path_difficulty': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'path_difficulty.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'info_equipment': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'info_equipment.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'type_period': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'type_period.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'ordinal': openapi.Schema(type=openapi.TYPE_NUMBER),
-                                                         'ordinal.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'type': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'type.original': openapi.Schema(type=openapi.TYPE_STRING),
-                                                     }
-                                                     ),
-                'request_parameters': openapi.Schema(type=openapi.TYPE_OBJECT,
-                                                     properties={
-                                                         'ordinal': openapi.Schema(type=openapi.TYPE_NUMBER),
-                                                         'type': openapi.Schema(type=openapi.TYPE_STRING),
-                                                         'intentName': openapi.Schema(type=openapi.TYPE_STRING)
-                                                     }
-                                                     )
-
+`
 **GET** /business_logic_db_layer/search/
 
 parameters:
