@@ -10,9 +10,9 @@ GET parameters:
 * path_difficulty
 * shop_enum
 
-Response:
+Response: 200
 
-> **200**
+>
 `{
   "fulfillmentMessages": 
                          [ {
@@ -24,7 +24,7 @@ Response:
 }`
 
 
-> **404**
+> 
 `{
   "fulfillmentMessages": 
                          [ {
@@ -35,7 +35,7 @@ Response:
                             } ]
 }`
 
-> **500**
+> 
 `{
   "fulfillmentMessages": 
                          [ {
@@ -100,15 +100,15 @@ Body request:
                         }
 }`
 
-Response:
+Response: 200
 
-> 201 `{"fulfillmentMessages": [{"text": {"text": ["Result is saved successfully!"]}}]}`
+> `{"fulfillmentMessages": [{"text": {"text": ["Result is saved successfully!"]}}]}`
 
-> 200 `{"fulfillmentMessages": [{"text": {"text": ["The result is already saved!"]}}]}`
+> `{"fulfillmentMessages": [{"text": {"text": ["The result is already saved!"]}}]}`
 
-> 404 `{"fulfillmentMessages": [{"text": {"text": ["No result found to save!"]}}]}`
+> `{"fulfillmentMessages": [{"text": {"text": ["No result found to save!"]}}]}`
 
-> 500 `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
 
 **GET** /business_logic_db_layer/search/
 
@@ -120,22 +120,38 @@ parameters:
 * path_difficulty
 * shop_enum
 
+Response: 200
+
+> 
+
+> 
+
+> 
 
 **POST** /business_logic_db_layer/search/
 
+Response: 200
+
+> 
+
+> 
+
+> 
+
+> 
+
 **POST** /business_logic_db_layer/delete/
 
-Response:
+Body request:
 
-> 204 `{"fulfillmentMessages": [{"text": {"text": ["The search is successfully deleted!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["The result is successfully deleted!"]}}]}`
+`{'type': string, 'ordinal': int, 'Info': string, 'number': int, 'Class': string, 'DifficultyActivityPath': string, 'ShopEnum': string, 'intentName': string}`
 
-> 200 `{"fulfillmentMessages": [{"text": {"text": ["Search table is empty"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result table is empty"]}}]}`
+Response: 200
 
-> 404 `{"fulfillmentMessages": [{"text": {"text": ["Search not found!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result not found!"]}}]}`
+>`{"fulfillmentMessages": [{"text": {"text": ["The search is successfully deleted!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["The result is successfully deleted!"]}}]}` 
 
-> 500 `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+> `{"fulfillmentMessages": [{"text": {"text": ["Search table is empty"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result table is empty"]}}]}`
 
-204: '{"fulfillmentMessages": [{"text": {"text": ["The search or result is successfully deleted!"]}}]}',
-            200: '{"fulfillmentMessages": [{"text": {"text": ["Search or result not found!"]}}]}',
-            404: '{"fulfillmentMessages": [{"text": {"text": ["Search or result table is empty"]}}]}',
-            500: '{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}'
+> `{"fulfillmentMessages": [{"text": {"text": ["Search not found!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result not found!"]}}]}`
+
+> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
