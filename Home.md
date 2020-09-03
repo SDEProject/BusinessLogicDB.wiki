@@ -70,9 +70,8 @@ Body request:
                           'type': string,
                           'intentName': string
                         }
-}
+}`
 
-`
 **GET** /business_logic_db_layer/search/
 
 parameters:
