@@ -18,15 +18,33 @@ Response:
                          [ {
                              "text": 
                                      {
-                                       "text": [_RESULTS LIST_]
+                                       "text": [LIST OF RESULTS]
                                      }
                             } ]
 }`
 
 
 > **404**
+`{
+  "fulfillmentMessages": 
+                         [ {
+                             "text": 
+                                     {
+                                       "text": "No results to show"
+                                     }
+                            } ]
+}`
 
 > **500**
+`{
+  "fulfillmentMessages": 
+                         [ {
+                             "text": 
+                                     {
+                                       "text": "ERROR: Something was wrong!"
+                                     }
+                            } ]
+}`
 
 **POST** /business_logic_db_layer/result/
 
