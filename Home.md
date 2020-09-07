@@ -12,7 +12,9 @@ GET parameters:
 
 Response: 200
 
-* ```json{"fulfillmentMessages": [{"text":{"text": [LIST OF RESULTS]}}]}```
+* ```json
+{"fulfillmentMessages": [{"text":{"text": [LIST OF RESULTS]}}]}
+```
 
 
 > `{
