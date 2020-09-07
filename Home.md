@@ -12,7 +12,7 @@ GET parameters:
 
 Response: 200
 
->`{
+>```json{
   "fulfillmentMessages": 
                          [ {
                              "text": 
@@ -20,7 +20,7 @@ Response: 200
                                        "text": [LIST OF RESULTS]
                                      }
                             } ]
-}`
+}```
 
 
 > `{
