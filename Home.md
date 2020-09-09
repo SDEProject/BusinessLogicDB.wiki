@@ -6,12 +6,15 @@ GET parameters:
 
 ```json
 {
+  "type: "result",
   "ordinal": "",
   "number": "",
   "info": "",
-  "subject": "",
-  "path_difficulty": "",
-  "shop_enum": ""
+  "Class": "",
+  "DifficultyActivityPath": "",
+  "ShopEnum": "",
+  "intentName": "retrieve",
+  "user_id": "0" 
 }
 ```
 
@@ -81,89 +84,182 @@ Body request:
                           "intentName": "save",
                           "user_id": "0"
                         }
-}```
+}
+```
 
-Response: 200
+Response: **201**
 
-> `{"fulfillmentMessages": [{"text": {"text": ["Result is saved successfully!"]}}]}`
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["Result is saved successfully!"]
+     }
+  }] 
+}
+```
 
-> `{"fulfillmentMessages": [{"text": {"text": ["The result is already saved!"]}}]}`
+Response: **200**
 
-> `{"fulfillmentMessages": [{"text": {"text": ["No result found to save!"]}}]}`
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["The result is already saved!"]
+     }
+  }] 
+}
+```
 
-> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+Response: **404**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["No result found to save!"]
+     }
+  }] 
+}
+```
+
+Response: **500**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["ERROR: Something was wrong!"]
+     }
+  }] 
+}
+```
 
 **GET** /business_logic_db_layer/search/
 
 GET parameters:
-* ordinal
-* number
-* info
-* subject
-* path_difficulty
-* shop_enum
 
-Response: 200
+```json
+{
+  "type: "search",
+  "ordinal": "",
+  "number": "",
+  "info": "",
+  "Class": "",
+  "DifficultyActivityPath": "",
+  "ShopEnum": "",
+  "intentName": "retrieve",
+  "user_id": "0" 
+}
+```
 
-> `{"fulfillmentMessages": [{"text": {"text": [LIST OF SEARCH]}}]}`
+Response: **200**
 
-> `{"fulfillmentMessages": [{"text": {"text": ["No search to show"]}}]}`
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["LIST OF SEARCH"]
+     }
+  }] 
+}
+```
 
-> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+Response: **404**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["No search to show"]
+     }
+  }] 
+}
+```
 
 **POST** /business_logic_db_layer/search/
 
-Body request: `{
- 'context': {
-              'comune': string,
-              'comune.original': string,
-              'checkin': string,
-              'checkin.original': string,
-              'subject': string,
-              'subject.original': string,
-              'class_to': string,
-              'class_to.original': string,
-              'stop': string,
-              'stop.original': string,
-              'comune_from': string,
-              'comune_from.original': string,
-              'comune_to': string,
-              'comune_to.original': string,
-              'class_from': string,
-              'class_from.original': string,
-              'region': string,
-              'region.original': string,
-              'poi_activity_from': string,
-              'poi_activity_from.original': string,
-              'poi_activity_to': string,
-              'poi_activity_to.original': string,
-              'path_number': string,
-              'path_number.original': string,
-              'information': string,
-              'information.original': string,
-              'shop_enum': string,
-              'shop_enum.original': string,
-              'order': string,
-              'order.original': string,
-              'path_difficulty': string,
-              'path_difficulty.original': string,
-              'info_equipment': string,
-              'info_equipment.original': string,
-              'type_period': string,
-              'type_period.original': string,
-              'ordinal': int,
-              'ordinal.original': int,
-              'type': string,
-              'type.original': string
-            },
-  'request_parameters': {
-                          'ordinal': int,
-                          'type': string,
-                          'intentName': string
-                        }
-}`
+Body request: 
 
-Response: 200
+```json
+{
+ "context": {
+              "comune": "",
+              "comune.original": "",
+              "checkin":"",
+              "checkin.original": "",
+              "subject":"",
+              "subject.original": "",
+              "class_to": "",
+              "class_to.original": "",
+              "region": "",
+              "region.original": "",
+              "poi_activity_from": "",
+              "poi_activity_from.original": "",
+              "poi_activity_to": "",
+              "poi_activity_to.original": "",
+              "path_number": "",
+              "path_number.original": "",
+              "information": [],
+              "information.original": [],
+              "shop_enum": "",
+              "shop_enum.original": "",
+              "path_difficulty": "",
+              "path_difficulty.original": "",
+              "info_equipment": "",
+              "info_equipment.original": "",
+              "order": [],
+              "order.original: [],
+              "durata": "",
+              "durata.original": ""
+            },
+  "request_parameters": {
+                          "ordinal": 0,
+                          "type": "search",
+                          "intentName": "save",
+                          "user_id": "0"
+                        }
+}
+```
+
+Response: **201**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["Search is saved successfully!"]
+     }
+  }] 
+}
+```
+
+Response: **200**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["The search is already saved!"]
+     }
+  }] 
+}
+```
+
+Response: **404**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["No search found to save!"]
+     }
+  }] 
+}
+```
+
+
+The search is already saved!
 
 > `{"fulfillmentMessages": [{"text": {"text": ["Search is saved successfully!"]}}]}`
 
