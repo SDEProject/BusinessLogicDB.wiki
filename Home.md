@@ -15,84 +15,71 @@ GET parameters:
 }
 ```
 
-Response: 200
+Response: **200**
 
 ```json
-{ "fulfillmentMessages":
-[{"text":{"text": [LIST OF RESULTS]}}]}```
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["LIST OF RESULTS"]
+     }
+  }] 
+}
+```
 
+Response: **404**
 
-> `{
-  "fulfillmentMessages": 
-                         [ {
-                             "text": 
-                                     {
-                                       "text": "No results to show"
-                                     }
-                            } ]
-}`
-
-> `{
-  "fulfillmentMessages": 
-                         [ {
-                             "text": 
-                                     {
-                                       "text": "ERROR: Something was wrong!"
-                                     }
-                            } ]
-}`
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["No results to show"]
+     }
+  }] 
+}
+```
 
 **POST** /business_logic_db_layer/result/
 
-Body request: `{
- 'context': {
-              'comune': string,
-              'comune.original': string,
-              'checkin': string,
-              'checkin.original': string,
-              'subject': string,
-              'subject.original': string,
-              'class_to': string,
-              'class_to.original': string,
-              'stop': string,
-              'stop.original': string,
-              'comune_from': string,
-              'comune_from.original': string,
-              'comune_to': string,
-              'comune_to.original': string,
-              'class_from': string,
-              'class_from.original': string,
-              'region': string,
-              'region.original': string,
-              'poi_activity_from': string,
-              'poi_activity_from.original': string,
-              'poi_activity_to': string,
-              'poi_activity_to.original': string,
-              'path_number': string,
-              'path_number.original': string,
-              'information': string,
-              'information.original': string,
-              'shop_enum': string,
-              'shop_enum.original': string,
-              'order': string,
-              'order.original': string,
-              'path_difficulty': string,
-              'path_difficulty.original': string,
-              'info_equipment': string,
-              'info_equipment.original': string,
-              'type_period': string,
-              'type_period.original': string,
-              'ordinal': int,
-              'ordinal.original': int,
-              'type': string,
-              'type.original': string
+Body request: ```json
+{
+ "context": {
+              "comune": "",
+              "comune.original": "",
+              "checkin":"",
+              "checkin.original": "",
+              "subject":"",
+              "subject.original": "",
+              "class_to": "",
+              "class_to.original": "",
+              "region": "",
+              "region.original": "",
+              "poi_activity_from": "",
+              "poi_activity_from.original": "",
+              "poi_activity_to": "",
+              "poi_activity_to.original": "",
+              "path_number": "",
+              "path_number.original": "",
+              "information": [],
+              "information.original": [],
+              "shop_enum": "",
+              "shop_enum.original": "",
+              "path_difficulty": "",
+              "path_difficulty.original": "",
+              "info_equipment": "",
+              "info_equipment.original": "",
+              "order": [],
+              "order.original: [],
+              "durata": "",
+              "durata.original": ""
             },
-  'request_parameters': {
-                          'ordinal': int,
-                          'type': string,
-                          'intentName': string
+  "request_parameters": {
+                          "ordinal": 1.0,
+                          "type": "result",
+                          "intentName": "save",
+                          "user_id": "0"
                         }
-}`
+}```
 
 Response: 200
 
