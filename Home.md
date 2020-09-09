@@ -49,7 +49,7 @@ Body request:
 ```json
 {
  "context": {
-              "comune": "",
+               "comune": "",
               "comune.original": "",
               "checkin":"",
               "checkin.original": "",
@@ -73,8 +73,6 @@ Body request:
               "path_difficulty.original": "",
               "info_equipment": "",
               "info_equipment.original": "",
-              "order": [],
-              "order.original": [],
               "durata": "",
               "durata.original": ""
             },
@@ -185,7 +183,7 @@ Body request:
 ```json
 {
  "context": {
-              "comune": "",
+               "comune": "",
               "comune.original": "",
               "checkin":"",
               "checkin.original": "",
@@ -209,8 +207,6 @@ Body request:
               "path_difficulty.original": "",
               "info_equipment": "",
               "info_equipment.original": "",
-              "order": [],
-              "order.original": [],
               "durata": "",
               "durata.original": ""
             },
