@@ -6,7 +6,7 @@ GET parameters:
 
 ```json
 {
-  "type: "result",
+  "type: "",
   "ordinal": "",
   "number": "",
   "info": "",
