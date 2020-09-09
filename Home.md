@@ -55,8 +55,6 @@ Body request:
               "checkin.original": "",
               "subject":"",
               "subject.original": "",
-              "class_to": "",
-              "class_to.original": "",
               "region": "",
               "region.original": "",
               "poi_activity_from": "",
@@ -183,14 +181,12 @@ Body request:
 ```json
 {
  "context": {
-               "comune": "",
+              "comune": "",
               "comune.original": "",
               "checkin":"",
               "checkin.original": "",
               "subject":"",
               "subject.original": "",
-              "class_to": "",
-              "class_to.original": "",
               "region": "",
               "region.original": "",
               "poi_activity_from": "",
