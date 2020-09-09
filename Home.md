@@ -83,7 +83,8 @@ Body request:
                           "type": "result",
                           "intentName": "save",
                           "user_id": "0"
-                        }
+                        },
+  "query": 0
 }
 ```
 
@@ -218,7 +219,8 @@ Body request:
                           "type": "search",
                           "intentName": "save",
                           "user_id": "0"
-                        }
+                        },
+   "query": 0
 }
 ```
 
@@ -258,29 +260,132 @@ Response: **404**
 }
 ```
 
+Response: **500**
 
-The search is already saved!
-
-> `{"fulfillmentMessages": [{"text": {"text": ["Search is saved successfully!"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["The search is already saved!"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["No search found to save!"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["ERROR: Something was wrong!"]
+     }
+  }] 
+}
+```
 
 **POST** /business_logic_db_layer/delete/
 
 Body request:
 
-`{'type': string, 'ordinal': int, 'Info': string, 'number': int, 'Class': string, 'DifficultyActivityPath': string, 'ShopEnum': string, 'intentName': string}`
+```json
+{
+  "type": "result", 
+  "Info": "", 
+  "number": 0, 
+  "ordinal": 0, 
+  "Class": "", 
+  "DifficultyActivityPath": "", 
+  "ShopEnum": "", 
+  "intentName": "delete", 
+  "user_id": 0
+}
+```
 
-Response: 200
+or
 
->`{"fulfillmentMessages": [{"text": {"text": ["The search is successfully deleted!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["The result is successfully deleted!"]}}]}` 
+```json
+{
+  "type": "search", 
+  "Info": "", 
+  "number": 0, 
+  "ordinal": 0, 
+  "Class": "", 
+  "DifficultyActivityPath": "", 
+  "ShopEnum": "", 
+  "intentName": "delete", 
+  "user_id": 0
+}
+```
 
-> `{"fulfillmentMessages": [{"text": {"text": ["Search table is empty"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result table is empty"]}}]}`
+Response: **200**
 
-> `{"fulfillmentMessages": [{"text": {"text": ["Search not found!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result not found!"]}}]}`
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["The result is successfully deleted!"]
+     }
+  }] 
+}
+```
 
-> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+or
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["The search is successfully deleted!"]
+     }
+  }] 
+}
+```
+
+Response: **404**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["No result to delete"]
+     }
+  }] 
+}
+```
+
+or
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["No search to delete"]
+     }
+  }] 
+}
+```
+
+or
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["Result not found!"]
+     }
+  }] 
+}
+```
+
+or
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["Search not found!"]
+     }
+  }] 
+}
+```
+
+Response: **500**
+
+```json
+{ 
+  "fulfillmentMessages": [{
+    "text": {
+      "text": ["ERROR: Something was wrong!"]
+     }
+  }] 
+}
+```
