@@ -6,7 +6,7 @@ GET parameters:
 
 ```json
 {
-  "type: "",
+  "type": "result",
   "ordinal": "",
   "number": "",
   "info": "",
@@ -74,7 +74,7 @@ Body request:
               "info_equipment": "",
               "info_equipment.original": "",
               "order": [],
-              "order.original: [],
+              "order.original": [],
               "durata": "",
               "durata.original": ""
             },
@@ -142,7 +142,7 @@ GET parameters:
 
 ```json
 {
-  "type: "search",
+  "type": "search",
   "ordinal": "",
   "number": "",
   "info": "",
@@ -210,7 +210,7 @@ Body request:
               "info_equipment": "",
               "info_equipment.original": "",
               "order": [],
-              "order.original: [],
+              "order.original": [],
               "durata": "",
               "durata.original": ""
             },
